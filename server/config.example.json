@@ -1,0 +1,13 @@
+{
+  "access": {
+    "enabled": true,
+    "code": "change-your-lan-passcode",
+    "secret": ""
+  },
+  "ownerCode": "Taichu",
+  "ai": {
+    "apiKey": "",
+    "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "model": "glm-4-flash-250414"
+  }
+}

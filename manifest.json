@@ -1,0 +1,19 @@
+{
+  "name": "太初的工作台",
+  "short_name": "太初",
+  "description": "太初的工作台",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF3FA",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

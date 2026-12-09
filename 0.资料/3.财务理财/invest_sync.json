@@ -1,0 +1,184 @@
+{
+  "holdings": [
+    {
+      "code": "510300",
+      "secid": "1.510300",
+      "name": "沪深300ETF",
+      "market": "沪",
+      "asset_type": "etf",
+      "shares": 1500,
+      "cost": 3.85,
+      "price": 4.02,
+      "market_value": 6030.0,
+      "pnl": 255.0,
+      "pnl_pct": 4.42,
+      "day_pct": 0.35,
+      "weight_pct": 24.1,
+      "stock_weight_pct": 35.5
+    },
+    {
+      "code": "512480",
+      "secid": "1.512480",
+      "name": "半导体ETF",
+      "market": "沪",
+      "asset_type": "etf",
+      "shares": 5000,
+      "cost": 0.795,
+      "price": 0.83,
+      "market_value": 4150.0,
+      "pnl": 175.0,
+      "pnl_pct": 4.4,
+      "day_pct": 0.24,
+      "weight_pct": 16.6,
+      "stock_weight_pct": 24.4
+    },
+    {
+      "code": "518880",
+      "secid": "1.518880",
+      "name": "黄金ETF",
+      "market": "沪",
+      "asset_type": "etf",
+      "shares": 600,
+      "cost": 7.12,
+      "price": 7.65,
+      "market_value": 4590.0,
+      "pnl": 318.0,
+      "pnl_pct": 7.44,
+      "day_pct": 0.49,
+      "weight_pct": 18.4,
+      "stock_weight_pct": 27.0
+    },
+    {
+      "code": "159915",
+      "secid": "0.159915",
+      "name": "创业板ETF",
+      "market": "深",
+      "asset_type": "etf",
+      "shares": 1000,
+      "cost": 2.16,
+      "price": 2.23,
+      "market_value": 2230.0,
+      "pnl": 70.0,
+      "pnl_pct": 3.24,
+      "day_pct": -0.28,
+      "weight_pct": 8.9,
+      "stock_weight_pct": 13.1
+    }
+  ],
+  "cash": 8000.0,
+  "total_asset": 25000.0,
+  "market_value": 17000.0,
+  "source": "开源演示组合 (宽基+科技+黄金 核心卫星配置)",
+  "sync_status": "demo",
+  "holdings_updated_at": "2026-12-09 15:00:00",
+  "bridge_updated_at": "2026-12-09 15:05:00",
+  "report_generated_at": "2026-12-09 15:05:00",
+  "critical_alerts": [],
+  "market_pulse": {
+    "sentiment_score": 62,
+    "regime": "温和轮动",
+    "limit_up": 68,
+    "limit_down": 6,
+    "total_amount_yi": 13850
+  },
+  "portfolio_risk": {
+    "available": true,
+    "sample_days": 120,
+    "var_95_1d_cny": 210,
+    "var_95_1d_pct": 0.84,
+    "portfolio_ann_vol_pct": 13.8,
+    "effective_holdings_n": 3.72
+  },
+  "hotspot_radar": {
+    "new_catalysts_count": 8,
+    "top_themes": [
+      {
+        "theme": "AI算力与端侧硬件",
+        "hits": 5,
+        "heat_score": 162.5,
+        "samples": [
+          "开源大模型推理加速框架发布",
+          "端侧智能芯片新品迭代"
+        ]
+      },
+      {
+        "theme": "人形机器人与精密传动",
+        "hits": 4,
+        "heat_score": 118.0,
+        "samples": [
+          "工业具身智能实训落地"
+        ]
+      }
+    ]
+  },
+  "etf_rotation_top": [
+    {
+      "symbol": "512480",
+      "name": "半导体ETF",
+      "ret60": 14.6,
+      "target_weight_pct": 20
+    }
+  ],
+  "paper_stats": {
+    "total": 6
+  },
+  "holding_reviews": [
+    {
+      "symbol": "510300",
+      "name": "沪深300ETF",
+      "price": 4.02,
+      "atr_stop": 3.82,
+      "resistance": 4.25,
+      "action": "持有",
+      "advice": "宽基压舱石趋势稳健，沿20日均线持有"
+    },
+    {
+      "symbol": "512480",
+      "name": "半导体ETF",
+      "price": 0.83,
+      "atr_stop": 0.76,
+      "resistance": 0.92,
+      "action": "持有",
+      "advice": "弹性卫星仓位，关注上方压力位分批止盈节奏"
+    },
+    {
+      "symbol": "518880",
+      "name": "黄金ETF",
+      "price": 7.65,
+      "atr_stop": 7.2,
+      "resistance": 8.15,
+      "action": "持有",
+      "advice": "跨资产低相关对冲底仓，降低组合整体波动"
+    },
+    {
+      "symbol": "159915",
+      "name": "创业板ETF",
+      "price": 2.23,
+      "atr_stop": 2.02,
+      "resistance": 2.35,
+      "action": "持有",
+      "advice": "成长配置仓位，严守下轨ATR纪律"
+    }
+  ],
+  "buy_signals": [
+    {
+      "market": "CN",
+      "symbol": "588000",
+      "name": "科创50ETF",
+      "price": 1.032,
+      "stop_loss": 0.975,
+      "take_profit": 1.14,
+      "action": "观察定投",
+      "score": 76,
+      "suggested_shares": 1000,
+      "suggested_amount_cny": 1032,
+      "currency": "CNY"
+    }
+  ],
+  "lhb_intel": {
+    "ok": false
+  },
+  "cb_radar": {
+    "ok": false
+  }
+}

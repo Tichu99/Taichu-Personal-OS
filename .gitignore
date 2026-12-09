@@ -1,0 +1,40 @@
+# 敏感凭据与个人本地配置（严禁入库）
+0.资料/local_ai_secret.js
+0.资料/1.独自档案/duzi_static.local.json
+0.资料/3.财务理财/个人消费账本/importer/config.json
+0.资料/3.财务理财/个人消费账本/bills_report.md
+0.资料/3.财务理财/个人消费账本/校验报告.md
+server/auth.json
+server/config.json
+server/taichu_sync_store.json
+server/bills_cache.json
+server/news_cache.json
+server/news_zh_dict.json
+server/cloud_session_proxy.js
+server/.cloud_proxy_cookies.json
+server/invest_sync/.secrets/
+server/invest_sync/data/
+server/invest_sync/backups/
+server/invest_sync/imports/
+server/invest_sync/持仓数据.md
+*.local.json
+*.local.js
+*.env
+
+# 本地私有数据库与个人原件
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+*.pdf
+*.csv
+
+# 运行环境与系统缓存
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.bak*
+.DS_Store
+Thumbs.db

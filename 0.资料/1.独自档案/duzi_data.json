@@ -1,0 +1,783 @@
+{
+  "generated_at": "2026-12-09 (Demo Dataset)",
+  "macro_summary": {
+    "period": "2024.01 ~ 2026.12 (演示数据)",
+    "months_count": 36,
+    "total_pre_tax": 238100,
+    "total_net_takehome": 208304.6,
+    "total_bonus": 10100.0
+  },
+  "asset_overview": {
+    "current_savings": 55000.0,
+    "large_expense_total": 9800,
+    "large_expense_count": 5
+  },
+  "year_summary": [
+    {
+      "year": 2024,
+      "months_count": 12,
+      "pre_tax": 74400.0,
+      "net_takehome": 65121.6,
+      "avg_monthly_net": 5426.8
+    },
+    {
+      "year": 2025,
+      "months_count": 12,
+      "pre_tax": 78500.0,
+      "net_takehome": 68633.0,
+      "avg_monthly_net": 5719.42
+    },
+    {
+      "year": 2026,
+      "months_count": 12,
+      "pre_tax": 85200.0,
+      "net_takehome": 74550.0,
+      "avg_monthly_net": 6212.5
+    }
+  ],
+  "monthly_salaries": [
+    {
+      "year": 2024,
+      "month": 1,
+      "month_str": "2024-01",
+      "total_pre_tax": 5900,
+      "base_salary": 4800.0,
+      "perf_salary": 800.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 4.2,
+      "net_takehome": 5135.8
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "month_str": "2024-02",
+      "total_pre_tax": 6000,
+      "base_salary": 4800.0,
+      "perf_salary": 900.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 7.2,
+      "net_takehome": 5232.8
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "month_str": "2024-03",
+      "total_pre_tax": 6100,
+      "base_salary": 4800.0,
+      "perf_salary": 1000.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 10.2,
+      "net_takehome": 5329.8
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "month_str": "2024-04",
+      "total_pre_tax": 5800,
+      "base_salary": 4800.0,
+      "perf_salary": 700.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 1.2,
+      "net_takehome": 5038.8
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "month_str": "2024-05",
+      "total_pre_tax": 5900,
+      "base_salary": 4800.0,
+      "perf_salary": 800.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 4.2,
+      "net_takehome": 5135.8
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "month_str": "2024-06",
+      "total_pre_tax": 6000,
+      "base_salary": 4800.0,
+      "perf_salary": 900.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 7.2,
+      "net_takehome": 5232.8
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "month_str": "2024-07",
+      "total_pre_tax": 6100,
+      "base_salary": 4800.0,
+      "perf_salary": 1000.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 10.2,
+      "net_takehome": 5329.8
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "month_str": "2024-08",
+      "total_pre_tax": 5800,
+      "base_salary": 4800.0,
+      "perf_salary": 700.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 1.2,
+      "net_takehome": 5038.8
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "month_str": "2024-09",
+      "total_pre_tax": 5900,
+      "base_salary": 4800.0,
+      "perf_salary": 800.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 4.2,
+      "net_takehome": 5135.8
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "month_str": "2024-10",
+      "total_pre_tax": 6000,
+      "base_salary": 4800.0,
+      "perf_salary": 900.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 7.2,
+      "net_takehome": 5232.8
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "month_str": "2024-11",
+      "total_pre_tax": 6100,
+      "base_salary": 4800.0,
+      "perf_salary": 1000.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 760.0,
+      "tax": 10.2,
+      "net_takehome": 5329.8
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "month_str": "2024-12",
+      "total_pre_tax": 8800,
+      "base_salary": 4800.0,
+      "perf_salary": 700.0,
+      "allowance": 300.0,
+      "bonus": 3000.0,
+      "insurance": 760.0,
+      "tax": 91.2,
+      "net_takehome": 7948.8
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "month_str": "2025-01",
+      "total_pre_tax": 6200,
+      "base_salary": 5100.0,
+      "perf_salary": 800.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 12.0,
+      "net_takehome": 5388.0
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "month_str": "2025-02",
+      "total_pre_tax": 6300,
+      "base_salary": 5100.0,
+      "perf_salary": 900.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 15.0,
+      "net_takehome": 5485.0
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "month_str": "2025-03",
+      "total_pre_tax": 6400,
+      "base_salary": 5100.0,
+      "perf_salary": 1000.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 18.0,
+      "net_takehome": 5582.0
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "month_str": "2025-04",
+      "total_pre_tax": 6100,
+      "base_salary": 5100.0,
+      "perf_salary": 700.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 9.0,
+      "net_takehome": 5291.0
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "month_str": "2025-05",
+      "total_pre_tax": 6200,
+      "base_salary": 5100.0,
+      "perf_salary": 800.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 12.0,
+      "net_takehome": 5388.0
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "month_str": "2025-06",
+      "total_pre_tax": 6300,
+      "base_salary": 5100.0,
+      "perf_salary": 900.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 15.0,
+      "net_takehome": 5485.0
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "month_str": "2025-07",
+      "total_pre_tax": 6400,
+      "base_salary": 5100.0,
+      "perf_salary": 1000.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 18.0,
+      "net_takehome": 5582.0
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "month_str": "2025-08",
+      "total_pre_tax": 6100,
+      "base_salary": 5100.0,
+      "perf_salary": 700.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 9.0,
+      "net_takehome": 5291.0
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "month_str": "2025-09",
+      "total_pre_tax": 6200,
+      "base_salary": 5100.0,
+      "perf_salary": 800.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 12.0,
+      "net_takehome": 5388.0
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "month_str": "2025-10",
+      "total_pre_tax": 6300,
+      "base_salary": 5100.0,
+      "perf_salary": 900.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 15.0,
+      "net_takehome": 5485.0
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "month_str": "2025-11",
+      "total_pre_tax": 6400,
+      "base_salary": 5100.0,
+      "perf_salary": 1000.0,
+      "allowance": 300.0,
+      "bonus": 0.0,
+      "insurance": 800.0,
+      "tax": 18.0,
+      "net_takehome": 5582.0
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "month_str": "2025-12",
+      "total_pre_tax": 9600,
+      "base_salary": 5100.0,
+      "perf_salary": 700.0,
+      "allowance": 300.0,
+      "bonus": 3500.0,
+      "insurance": 800.0,
+      "tax": 114.0,
+      "net_takehome": 8686.0
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "month_str": "2026-01",
+      "total_pre_tax": 6800,
+      "base_salary": 5500.0,
+      "perf_salary": 950.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 28.5,
+      "net_takehome": 5921.5
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "month_str": "2026-02",
+      "total_pre_tax": 6800,
+      "base_salary": 5500.0,
+      "perf_salary": 950.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 28.5,
+      "net_takehome": 5921.5
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "month_str": "2026-03",
+      "total_pre_tax": 6850,
+      "base_salary": 5500.0,
+      "perf_salary": 1000.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 30.0,
+      "net_takehome": 5970.0
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "month_str": "2026-04",
+      "total_pre_tax": 6750,
+      "base_salary": 5500.0,
+      "perf_salary": 900.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 27.0,
+      "net_takehome": 5873.0
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "month_str": "2026-05",
+      "total_pre_tax": 6800,
+      "base_salary": 5500.0,
+      "perf_salary": 950.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 28.5,
+      "net_takehome": 5921.5
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "month_str": "2026-06",
+      "total_pre_tax": 6800,
+      "base_salary": 5500.0,
+      "perf_salary": 950.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 28.5,
+      "net_takehome": 5921.5
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "month_str": "2026-07",
+      "total_pre_tax": 6850,
+      "base_salary": 5500.0,
+      "perf_salary": 1000.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 30.0,
+      "net_takehome": 5970.0
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "month_str": "2026-08",
+      "total_pre_tax": 6750,
+      "base_salary": 5500.0,
+      "perf_salary": 900.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 27.0,
+      "net_takehome": 5873.0
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "month_str": "2026-09",
+      "total_pre_tax": 6800,
+      "base_salary": 5500.0,
+      "perf_salary": 950.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 28.5,
+      "net_takehome": 5921.5
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "month_str": "2026-10",
+      "total_pre_tax": 6800,
+      "base_salary": 5500.0,
+      "perf_salary": 950.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 28.5,
+      "net_takehome": 5921.5
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "month_str": "2026-11",
+      "total_pre_tax": 6850,
+      "base_salary": 5500.0,
+      "perf_salary": 1000.0,
+      "allowance": 350.0,
+      "bonus": 0.0,
+      "insurance": 850.0,
+      "tax": 30.0,
+      "net_takehome": 5970.0
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "month_str": "2026-12",
+      "total_pre_tax": 10350,
+      "base_salary": 5500.0,
+      "perf_salary": 900.0,
+      "allowance": 350.0,
+      "bonus": 3600.0,
+      "insurance": 850.0,
+      "tax": 135.0,
+      "net_takehome": 9365.0
+    }
+  ],
+  "career_level": {
+    "current_level": "Junior/Mid Engineer (L2 演示)",
+    "target_level": "Senior Engineer (L3 演示)",
+    "monthly_base_diff": "+¥1,200/月",
+    "annual_impact": "年化增幅约 +¥16,000",
+    "core_criteria": [
+      "独立负责核心模块开发与可维护性重构沉淀",
+      "完成 2 项日常工程自动化提效脚本落地",
+      "输出高质量技术复盘笔记与开源实践项目"
+    ]
+  },
+  "debts": [
+    {
+      "who": "朋友 A (示例数据)",
+      "status": "部分待收",
+      "purpose": "合租押金分摊示例",
+      "amount": 1200,
+      "recovered": 900,
+      "balance": 300
+    }
+  ],
+  "payments": [
+    {
+      "name": "合租房租 / 居住固定开销 (示例)",
+      "amount": 1200,
+      "cycle": "每月10日",
+      "bank": "示例储蓄卡",
+      "note": "演示刚性固定现金流台账"
+    },
+    {
+      "name": "稳健定投储备金 (示例)",
+      "amount": 800,
+      "cycle": "每月15日",
+      "bank": "示例理财户",
+      "note": "每月发薪后自动转入安全垫/基金定投"
+    }
+  ],
+  "large_expenses": [
+    {
+      "item": "组装办公学习台式机 (示例)",
+      "category": "生产力装备",
+      "date": "2025-06",
+      "amount": 4200
+    },
+    {
+      "item": "27寸 2K 护眼显示器",
+      "category": "数码外设",
+      "date": "2025-09",
+      "amount": 1100
+    },
+    {
+      "item": "周边与省外短途旅行体验",
+      "category": "旅行探索",
+      "date": "2025-10",
+      "amount": 2200
+    },
+    {
+      "item": "人体工学办公椅",
+      "category": "健康办公",
+      "date": "2026-03",
+      "amount": 900
+    },
+    {
+      "item": "专业技能进阶课程与书籍",
+      "category": "自我投资",
+      "date": "2026-08",
+      "amount": 1400
+    }
+  ],
+  "plans": [
+    {
+      "category": "技术深耕",
+      "title": "构建个人全离线优先数字工作台与自动化工具箱",
+      "weight_pct": "30%",
+      "status": "推进中",
+      "start": "2026-01",
+      "end": "2026-12",
+      "span_months": 12,
+      "progress": 0.78
+    },
+    {
+      "category": "身心体态",
+      "title": "每周 3 次力量训练 + 日均 8000 步 + 24:00 前入睡",
+      "weight_pct": "25%",
+      "status": "稳健执行",
+      "start": "2026-01",
+      "end": "2026-12",
+      "span_months": 12,
+      "progress": 0.72
+    },
+    {
+      "category": "稳健理财",
+      "title": "核心宽基 + 黄金对冲低回撤资产配置体系",
+      "weight_pct": "25%",
+      "status": "推进中",
+      "start": "2026-01",
+      "end": "2026-12",
+      "span_months": 12,
+      "progress": 0.65
+    },
+    {
+      "category": "阅读探索",
+      "title": "全年精读 12 本硬核工程与思维经典并探索 3 座新城市",
+      "weight_pct": "20%",
+      "status": "推进中",
+      "start": "2026-01",
+      "end": "2026-12",
+      "span_months": 12,
+      "progress": 0.6
+    }
+  ],
+  "trips": [
+    {
+      "name": "江南西湖与龙井茶山周末行 (演示)",
+      "date": "2025.04",
+      "days": "2天",
+      "destination": "杭州 · 西湖 · 灵隐",
+      "total_cost": 420.0,
+      "highlights": "环西湖晨间骑行、龙井茶园徒步与城际短途放松体验",
+      "breakdown": [
+        {
+          "item": "城际动车",
+          "amount": 140
+        },
+        {
+          "item": "青旅餐饮",
+          "amount": 280
+        }
+      ]
+    },
+    {
+      "name": "六朝古都明城墙与钟山秋游 (演示)",
+      "date": "2025.09",
+      "days": "2天",
+      "destination": "南京 · 钟山 · 秦淮",
+      "total_cost": 560.0,
+      "highlights": "紫金山梧桐大道漫步、明城墙日落与博物院历史寻访",
+      "breakdown": [
+        {
+          "item": "高铁二等座",
+          "amount": 200
+        },
+        {
+          "item": "食宿门票",
+          "amount": 360
+        }
+      ]
+    },
+    {
+      "name": "胶东滨海栈桥与崂山环海行 (演示)",
+      "date": "2026.05",
+      "days": "3天",
+      "destination": "青岛 · 八大关 · 崂山",
+      "total_cost": 1180.0,
+      "highlights": "海岸木栈道漫步、红瓦绿树老城区与小麦岛海风日落",
+      "breakdown": [
+        {
+          "item": "往返高铁",
+          "amount": 520
+        },
+        {
+          "item": "住宿餐饮",
+          "amount": 660
+        }
+      ]
+    },
+    {
+      "name": "十三朝古都长安历史文化行 (演示)",
+      "date": "2026.10",
+      "days": "3天",
+      "destination": "西安 · 古城墙 · 大雁塔",
+      "total_cost": 1640.0,
+      "highlights": "古城墙骑行、博物馆文物探访与关中地道面食体验",
+      "breakdown": [
+        {
+          "item": "往返交通",
+          "amount": 780
+        },
+        {
+          "item": "青旅食宿",
+          "amount": 860
+        }
+      ]
+    }
+  ],
+  "daily_cost": {
+    "annual_total": 19800,
+    "monthly_avg": 1650,
+    "workday_daily": 45,
+    "weekend_daily": 80,
+    "breakdown": [
+      {
+        "item": "日常三餐与果蔬茶饮",
+        "annual": 12000,
+        "note": "均衡营养自制与食堂/简餐搭配"
+      },
+      {
+        "item": "地铁公交与单车通勤",
+        "annual": 2400,
+        "note": "绿色公共交通为主"
+      },
+      {
+        "item": "宽带通讯与数字订阅",
+        "annual": 1800,
+        "note": "手机套餐、云盘与开发工具订阅"
+      },
+      {
+        "item": "运动健身与日用杂项",
+        "annual": 3600,
+        "note": "日常百货、理发及运动开销"
+      }
+    ]
+  },
+  "broadband": [
+    {
+      "carrier": "千兆光纤套餐 A (演示)",
+      "package": "1000M FTTR 融合版",
+      "monthly_fee": 99,
+      "features": "含全屋光猫与流量共享",
+      "score": "★★★★☆ 性价比高"
+    },
+    {
+      "carrier": "商务专线套餐 B (演示)",
+      "package": "500M 低延迟版",
+      "monthly_fee": 79,
+      "features": "晚高峰速率稳定",
+      "score": "★★★★☆ 稳定省心"
+    }
+  ],
+  "joint_fund": {
+    "rule": "三仓配置原则：生活应急金（6~10个月刚性安全垫）+ 核心宽基定投 + 卫星仓位分离。",
+    "accounts": [
+      {
+        "name": "🛡️ 应急安全垫底仓 (货币/定存)",
+        "balance": 30000,
+        "ratio": "54.5%",
+        "purpose": "覆盖约 10 个月刚性房租与生活费安全垫"
+      },
+      {
+        "name": "📈 跨资产ETF实盘定投组合",
+        "balance": 25000,
+        "ratio": "45.5%",
+        "purpose": "宽基 + 科技 + 黄金小额定投长期复利"
+      }
+    ]
+  },
+  "rates": [
+    {
+      "name": "货币基金 / 现金宝参考",
+      "rate": "1.65%",
+      "features": "T+0 灵活取用 · 零回撤底仓",
+      "daily_10k": "¥0.45"
+    },
+    {
+      "name": "国债逆回购 (季末/节前窗口)",
+      "rate": "2.40%",
+      "features": "周四操作享多天计息",
+      "daily_10k": "¥0.66"
+    }
+  ],
+  "travel_guide": {
+    "tips": "演示模板：跨城出行前提前核对有效证件、车次航班预约与移动电源容量。",
+    "checklist": [
+      {
+        "item": "身份证 / 护照及电子票据",
+        "status": "出行必查",
+        "desc": "出发前确认证件有效并截图保存关键行程单"
+      },
+      {
+        "item": "充电宝 / 折叠伞 / 常用应急药",
+        "status": "已备齐",
+        "desc": "轻量收纳，兼顾晴雨天气与长途续航"
+      }
+    ]
+  }
+}
